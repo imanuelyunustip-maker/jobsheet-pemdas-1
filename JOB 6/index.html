@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KabarKini - Portal Berita</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>KABAR<span>KINI</span></h1>
+  <div class="header-actions">
+    <input type="text" id="searchInput" placeholder="Cari berita...">
+    <button id="themeButton">🌙</button>
+  </div>
+</header>
+
+<nav>
+  <button data-filter="Semua">Beranda</button>
+  <button data-filter="Nasional">Nasional</button>
+  <button data-filter="Teknologi">Teknologi</button>
+  <button data-filter="Olahraga">Olahraga</button>
+  <button data-filter="Pendidikan">Pendidikan</button>
+  <button data-filter="Hiburan">Hiburan</button>
+</nav>
+
+<main>
+  <section class="headline">
+    <p>BERITA UTAMA</p>
+    <h2>Inovasi Digital Membuka Peluang Baru bagi Generasi Muda Indonesia</h2>
+    <span>5 November 2026 | Redaksi KabarKini</span>
+  </section>
+
+  <h2 class="section-title">Berita Terbaru</h2>
+
+  <section class="news-container" id="newsGrid">
+
+    <article class="news-card" data-category="Nasional">
+      <div class="news-image red">🤝</div>
+      <div class="news-content">
+        <small>NASIONAL</small>
+        <h3>Semangat Gotong Royong Memperkuat Persatuan Masyarakat</h3>
+        <p>Kerja sama dan kepedulian menjadi modal penting membangun lingkungan.</p>
+      </div>
+    </article>
+
+    <article class="news-card" data-category="Teknologi">
+      <div class="news-image blue">🤖</div>
+      <div class="news-content">
+        <small>TEKNOLOGI</small>
+        <h3>Perkembangan Robotika dan Otomasi di Indonesia</h3>
+        <p>Robotika membantu pekerjaan menjadi lebih efektif dan efisien.</p>
+      </div>
+    </article>
+
+    <article class="news-card" data-category="Olahraga">
+      <div class="news-image green">🏃</div>
+      <div class="news-content">
+        <small>OLAHRAGA</small>
+        <h3>Pentingnya Olahraga Rutin untuk Menjaga Kebugaran</h3>
+        <p>Olahraga teratur membantu menjaga kesehatan tubuh.</p>
+      </div>
+    </article>
+
+    <article class="news-card" data-category="Pendidikan">
+      <div class="news-image gold">📚</div>
+      <div class="news-content">
+        <small>PENDIDIKAN</small>
+        <h3>Belajar Kreatif Membuat Kegiatan Sekolah Menyenangkan</h3>
+        <p>Belajar kreatif mendorong siswa lebih aktif dan produktif.</p>
+      </div>
+    </article>
+
+    <article class="news-card" data-category="Hiburan">
+      <div class="news-image purple">🎨</div>
+      <div class="news-content">
+        <small>HIBURAN</small>
+        <h3>Karya Anak Muda Meramaikan Dunia Kreatif Digital</h3>
+        <p>Kreativitas generasi muda menghasilkan berbagai karya menarik.</p>
+      </div>
+    </article>
+
+    <article class="news-card" data-category="Nasional">
+      <div class="news-image gray">🌱</div>
+      <div class="news-content">
+        <small>NASIONAL</small>
+        <h3>Menjaga Kebersihan Lingkungan Dimulai dari Kebiasaan Kecil</h3>
+        <p>Memilah sampah merupakan langkah sederhana menjaga lingkungan.</p>
+      </div>
+    </article>
+
+  </section>
+
+  <p id="emptyState">Berita tidak ditemukan.</p>
+</main>
+
+<footer>
+  <h2>KABARKINI</h2>
+  <p>Portal berita informatif untuk semua.</p>
+  <p>© 2026 KabarKini - Proyek Pembelajaran</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
